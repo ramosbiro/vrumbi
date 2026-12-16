@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vrumbi: GPS que funciona sem internet</title>
+<meta name="description" content="Mapa, busca e rota no próprio celular, em 217 países e territórios. Navegação 3D, clima, modo caminhão, diagnóstico do carro e treinos. Para Android e Wear OS.">
+<meta property="og:title" content="Vrumbi: GPS que funciona sem internet">
+<meta property="og:description" content="Mapa, busca e rota no próprio celular, em 217 países e territórios.">
+<meta property="og:image" content="https://ramosbiro.github.io/vrumbi/img/capa.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#22252d">
+<link rel="icon" href="carro.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fontes.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="mapa" aria-hidden="true"></canvas>
+<canvas id="chuva" aria-hidden="true"></canvas>
+<img id="carro" src="carro.svg" alt="" width="84" height="56">
+
+<header>
+  <a class="marca" href="#inicio"><img src="logo.svg" alt="Vrumbi" width="120" height="30"></a>
+  <div class="sinal"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i><span>Com internet</span></div>
+  <nav><button class="botao claro idioma" type="button">English</button><a class="botao cheio" href="https://github.com/ramosbiro/mapafull-versoes/releases/latest" data-en="Download">Baixar</a></nav>
+</header>
+
+<main>
+  <section class="abertura" id="inicio">
+    <div class="painel">
+      <h1 data-en="The GPS that keeps going when the internet stops.">O GPS que continua quando a internet acaba.</h1>
+      <p data-en="Map, search and routes live on your phone. In 217 countries and territories, with or without signal.">Mapa, busca e rota ficam no seu celular. Em 217 países e territórios, com ou sem sinal.</p>
+      <div class="acoes">
+        <a class="botao cheio" href="https://github.com/ramosbiro/mapafull-versoes/releases/latest" data-en="Download for Android">Baixar para Android</a>
+        <a class="botao claro" href="#rota" data-en="Take the drive">Fazer o caminho</a>
+      </div>
+    </div>
+    <div class="aparelho"><div class="telas"><img class="agora" src="img/mapa.webp" width="540" height="1145" alt="Mapa 3D do Vrumbi na região da Avenida Paulista"></div></div>
+  </section>
+
+  <div class="viagem">
+    <div>
+      <section class="parada" id="rota"><div class="painel"><span class="placa" data-en="Route">Rota</span>
+        <h2 data-en="Pick how you travel">Escolha como você vai</h2>
+        <p data-en="Car, motorcycle, truck, bicycle or on foot. Vrumbi compares the routes and shows time, distance and tolls before you leave.">Carro, moto, caminhão, bicicleta ou a pé. O Vrumbi compara os caminhos e mostra tempo, distância e pedágio antes de você sair.</p></div></section>
+
+      <section class="parada"><div class="painel"><span class="placa" data-en="Navigation">Navegação</span>
+        <h2 data-en="Turn by turn, in 3D">Curva a curva, em 3D</h2>
+        <p data-en="Voice guidance, the right lane for each turn, speed cameras and speed limits. Miss a turn and the new route is worked out on the phone itself.">Voz, a faixa certa para cada conversão, radares e limite de velocidade. Errou a entrada? O novo caminho é calculado no próprio celular.</p></div></section>
+
+      <section class="parada"><div class="painel"><span class="placa" data-en="Offline maps">Mapas offline</span>
+        <h2 data-en="One download and the whole country comes along">Um download e o país inteiro vai junto</h2>
+        <p data-en="Each map already brings roads, addresses, places and routes. Choose the country, or just your state.">Cada mapa já traz ruas, endereços, lugares e rotas. Baixe o país, ou só o seu estado.</p></div></section>
+
+      <section class="parada" data-noite><div class="painel"><span class="placa amarela" data-en="Weather">Clima</span>
+        <h2 data-en="It knows when the rain gets here">Sabe quando a chuva chega</h2>
+        <p data-en="The temperature is the average of 6 weather models, checked every day against real stations. Rain radar and official warnings come along, and the sky on the map follows the weather outside.">A temperatura é a média de 6 modelos, conferida todo dia com estações reais. Vem com radar de chuva e avisos oficiais, e o céu do mapa acompanha o tempo lá fora.</p></div></section>
+
+      <section class="parada"><div class="painel"><span class="placa azul" data-en="Layers">Camadas</span>
+        <h2 data-en="Everything around you, switched on one by one">Tudo em volta, ligado um a um</h2>
+        <p data-en="Choose what shows on the map.">Escolha o que aparece no mapa.</p>
+        <ul><li data-en="Fuel stations and speed cameras">Postos de combustível e radares</li><li data-en="Hospitals, clinics and pharmacies">Hospitais, clínicas e farmácias</li><li data-en="Shops, restaurants and parking">Comércio, restaurantes e estacionamentos</li><li data-en="Risk areas and community alerts">Áreas de risco e alertas da comunidade</li></ul></div></section>
+
+      <section class="parada"><div class="painel"><span class="placa amarela" data-en="Truck">Caminhão</span>
+        <h2 data-en="A route that fits your truck">Rota que cabe no seu caminhão</h2>
+        <p data-en="Enter height, width, weight and axles. Vrumbi avoids low bridges and restricted roads, and knows the legal limits of each country.">Informe altura, largura, peso e eixos. O Vrumbi desvia de viaduto baixo e via proibida, e conhece o limite legal de cada país.</p></div></section>
+
+      <section class="parada"><div class="painel"><span class="placa azul" data-en="Connected car">Carro conectado</span>
+        <h2 data-en="See what your car is saying">Veja o que o carro está dizendo</h2>
+        <p data-en="With a Bluetooth OBD2 adapter, the phone becomes a dashboard and a scanner.">Com um adaptador OBD2 Bluetooth, o celular vira painel e scanner.</p>
+        <ul><li data-en="Speed, RPM, temperature and fuel, live">Velocidade, giro, temperatura e combustível ao vivo</li><li data-en="Fault codes explained in plain words">Códigos de defeito explicados em português claro</li><li data-en="Trucks and buses too (J1939)">Também para caminhão e ônibus (J1939)</li></ul></div></section>
+
+      <section class="parada"><div class="painel"><span class="placa" data-en="Workouts and health">Treinos e saúde</span>
+        <h2 data-en="On foot, by bike or on your wrist">A pé, de bicicleta ou no pulso</h2>
+        <p data-en="Walks, runs and rides with a route, goals and a training plan. The Wear OS watch app measures heart rate, and your data stays on your phone.">Caminhada, corrida e pedal com trajeto, metas e plano de treino. O app de relógio Wear OS mede os batimentos, e os dados ficam no seu celular.</p></div></section>
+    </div>
+    <div class="caixa-palco"><div class="palco"><div class="aparelho"><div class="telas">
+      <img src="img/rota.webp" width="540" height="1145" alt="Opções de rota até o Parque Ibirapuera">
+      <img src="img/nav.webp" width="540" height="1145" alt="Navegação 3D com a próxima conversão">
+      <img src="img/paises.webp" width="540" height="1145" alt="Lista de países para baixar">
+      <img src="img/chuva.webp" width="540" height="1145" alt="Mapa à noite com chuva no céu">
+      <img src="img/camadas.webp" width="540" height="1145" alt="Camadas do mapa">
+      <img src="img/caminhao.webp" width="540" height="1145" alt="Medidas do caminhão">
+      <img src="img/obd.webp" width="540" height="1145" alt="Painel do carro conectado">
+      <img src="img/treino.webp" width="540" height="1145" alt="Tela de treinos">
+    </div></div></div></div>
+  </div>
+
+  <section class="mais">
+    <h2 data-en="And there is more on the way">E ainda tem mais no caminho</h2>
+    <div class="tira">
+      <figure><img loading="lazy" src="img/clima.webp" width="540" height="1145" alt="Clima hora a hora"><figcaption data-en="Weather hour by hour and for the next days">Clima hora a hora e dos próximos dias</figcaption></figure>
+      <figure><img loading="lazy" src="img/obd-defeitos.webp" width="540" height="1145" alt="Defeitos do carro"><figcaption data-en="Car faults, read and explained">Defeitos do carro, lidos e explicados</figcaption></figure>
+      <figure><img loading="lazy" src="img/planeta.webp" width="540" height="1145" alt="O planeta visto do espaço"><figcaption data-en="Zoom out to the whole planet, day and night">Do seu bairro ao planeta, com dia e noite</figcaption></figure>
+      <figure><img loading="lazy" src="img/avisar.webp" width="540" height="1145" alt="Avisar na via"><figcaption data-en="Warn other drivers with one tap">Avise quem vem atrás com um toque</figcaption></figure>
+      <figure><img loading="lazy" src="img/plano.webp" width="540" height="1145" alt="Plano de corrida"><figcaption data-en="A running plan, day by day">Plano de corrida, dia a dia</figcaption></figure>
+      <figure><img loading="lazy" src="img/busca.webp" width="540" height="1145" alt="Busca"><figcaption data-en="Home, work, favorites and what is nearby">Casa, trabalho, favoritos e o que está perto</figcaption></figure>
+    </div>
+    <div class="grade">
+      <div><h3 data-en="&quot;Hey, Vrumbi&quot;">"Ei, Vrumbi"</h3><p data-en="Ask for a route, the weather or music by voice, with your hands on the wheel.">Peça rota, clima ou música por voz, sem tirar a mão do volante.</p></div>
+      <div><h3 data-en="Community alerts">Alertas da comunidade</h3><p data-en="One tap marks a pothole, an accident or stopped traffic for everyone.">Um toque avisa todo mundo de buraco, acidente ou trânsito parado.</p></div>
+      <div><h3 data-en="Windshield panel">Painel no para-brisa</h3><p data-en="Speed and next turn reflected on the glass at night.">Velocidade e próxima conversão refletidas no vidro, à noite.</p></div>
+      <div><h3 data-en="Messages while driving">Mensagens na direção</h3><p data-en="Vrumbi reads them aloud and you answer by voice.">O Vrumbi lê em voz alta e você responde falando.</p></div>
+      <div><h3 data-en="On your watch">No relógio</h3><p data-en="The next turn and your workout on your wrist, on Wear OS.">A próxima conversão e o treino no pulso, no Wear OS.</p></div>
+      <div><h3 data-en="18 languages">18 idiomas</h3><p data-en="Including Arabic, with the whole screen from right to left.">Inclusive árabe, com a tela da direita para a esquerda.</p></div>
+    </div>
+  </section>
+
+  <section class="chegada">
+    <img src="carro-claro.svg" alt="" width="170" height="113">
+    <h2 data-en="You have arrived.">Você chegou.</h2>
+    <p data-en="Download the app, open the file and allow the installation. It updates itself from then on.">Baixe o aplicativo, abra o arquivo e permita a instalação. Depois disso ele se atualiza sozinho.</p>
+    <div class="acoes"><a class="botao" href="https://github.com/ramosbiro/mapafull-versoes/releases/latest" data-en="Download for Android">Baixar para Android</a><a class="botao sec" href="https://github.com/ramosbiro/vrumbi/issues/new" data-en="Send a suggestion">Enviar sugestão</a></div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Leandro Ramos</span>
+  <a href="https://github.com/ramosbiro/vrumbi">GitHub</a>
+  <a href="https://github.com/ramosbiro/mapafull-versoes/releases" data-en="All versions">Todas as versões</a>
+  <a href="https://ramosbiro.github.io/wakedrim/">Wakedrim</a>
+  <span data-en="Maps © OpenStreetMap contributors">Mapas © colaboradores do OpenStreetMap</span>
+</footer>
+<script type="module" src="cena.js"></script>
+</body>
+</html>

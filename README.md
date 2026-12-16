@@ -5,7 +5,7 @@
 [![versão](https://img.shields.io/github/v/release/ramosbiro/mapafull-versoes?label=versão&color=FF5B1F)](https://github.com/ramosbiro/mapafull-versoes/releases/latest) ![Android](https://img.shields.io/badge/Android-Wear%20OS-3DDC84?logo=android&logoColor=white) ![idiomas](https://img.shields.io/badge/idiomas-18-4FB3F2)
 
 ### [⬇️ Baixar para Android](https://github.com/ramosbiro/mapafull-versoes/releases/latest)
-[English](./README.en.md) · [Todas as versões](https://github.com/ramosbiro/mapafull-versoes/releases) · [Enviar sugestão](https://github.com/ramosbiro/vrumbi/issues/new)
+**[Site](https://ramosbiro.github.io/vrumbi/)** · [English](./README.en.md) · [Todas as versões](https://github.com/ramosbiro/mapafull-versoes/releases) · [Enviar sugestão](https://github.com/ramosbiro/vrumbi/issues/new)
 
 </div>
 
@@ -13,7 +13,9 @@
 
 <div align="center">
 
-<img src="imagens/mapa.jpg" width="19%" alt="Mapa 3D" /> <img src="imagens/rota.jpg" width="19%" alt="Opções de rota" /> <img src="imagens/navegacao.jpg" width="19%" alt="Navegação passo a passo" /> <img src="imagens/mapas-offline.jpg" width="19%" alt="Mapas offline por país" /> <img src="imagens/treino.jpg" width="19%" alt="Treinos e saúde" />
+<img src="docs/img/mapa.webp" width="19%" alt="Mapa 3D" /> <img src="docs/img/rota.webp" width="19%" alt="Opções de rota" /> <img src="docs/img/nav.webp" width="19%" alt="Navegação 3D" /> <img src="docs/img/paises.webp" width="19%" alt="Mapas offline por país" /> <img src="docs/img/chuva.webp" width="19%" alt="Chuva no céu do mapa" />
+
+<img src="docs/img/camadas.webp" width="19%" alt="Camadas do mapa" /> <img src="docs/img/caminhao.webp" width="19%" alt="Modo caminhão" /> <img src="docs/img/obd.webp" width="19%" alt="Carro conectado (OBD2)" /> <img src="docs/img/clima.webp" width="19%" alt="Clima hora a hora" /> <img src="docs/img/treino.webp" width="19%" alt="Treinos e saúde" />
 
 </div>
 
