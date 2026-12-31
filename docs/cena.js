@@ -183,4 +183,4 @@ addEventListener('scroll', pedir, { passive: true });
 addEventListener('resize', medir);
 medir();
 // os outros idiomas, com as bandeiras, e o movimento; sem eles o botão acima continua valendo
-import('/idiomas/vida.js?v=2').then((m) => m.page(idioma, new URL('textos.js?v=1', document.baseURI).href, (k, diz) => { lingua = k; lg = k === 'pt' ? 'pt' : 'en'; dizer = diz; traduzir(); pedir(); }, { cards: '.parada .painel, .tira figure, .grade > div, .gift', leads: '.mais > h2, .chegada h2', texts: 'h2, h3, p:not(:has(a, button))' })).catch(() => {});
+import('/idiomas/vida.js?v=2').then((m) => m.page(idioma, new URL('textos.js?v=2', document.baseURI).href, (k, diz) => { lingua = k; lg = k === 'pt' ? 'pt' : 'en'; dizer = diz; traduzir(); pedir(); }, { cards: '.parada .painel, .tira figure, .grade > div, .gift', leads: '.mais > h2, .chegada h2', texts: 'h2, h3, p:not(:has(a, button))' })).catch(() => {});
