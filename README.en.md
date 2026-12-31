@@ -30,7 +30,13 @@
 - **18 languages**, including right-to-left Arabic
 
 ## Technology
-JavaScript and Capacitor with native Java code (Android and Wear OS), MapLibre GL, PMTiles, BRouter, serverless backend on Cloudflare Workers and D1. Maps © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
+JavaScript and Capacitor with native Java and Kotlin code (Android and Wear OS), MapLibre GL, PMTiles, routing with BRouter, OSRM and Valhalla, and a server on Cloudflare Workers and D1.
+
+The offline path is the normal one: each piece of the map comes first from the downloaded package, and the route calculated on the device has the same format as the online one. The server takes no part in the map, the search or the route. The same source builds three apps: this one, [Vrumbi Clima](https://github.com/ramosbiro/vrumbi-clima) and [Vrumbi Treino](https://github.com/ramosbiro/vrumbi-treino).
+
+Architecture, decisions, numbers and limits: **[TECHNOLOGY.md](TECHNOLOGY.md)**
+
+Maps © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 
 ---
 © 2026 [Leandro Ramos](https://github.com/ramosbiro). All rights reserved. The app's source code is not hosted here.

@@ -36,7 +36,13 @@
 Baixe o APK da [última versão](https://github.com/ramosbiro/mapafull-versoes/releases/latest), abra e permita a instalação. O app avisa quando há versão nova e se atualiza.
 
 ## Tecnologia
-JavaScript e Capacitor com código nativo em Java (Android e Wear OS), MapLibre GL, PMTiles, rotas com BRouter, backend serverless em Cloudflare Workers e D1. Mapas © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright).
+JavaScript e Capacitor com código nativo em Java e Kotlin (Android e Wear OS), MapLibre GL, PMTiles, rotas com BRouter, OSRM e Valhalla, e um servidor em Cloudflare Workers e D1.
+
+O caminho sem internet é o normal: cada pedaço do mapa vem primeiro do pacote baixado, e a rota calculada no aparelho sai no mesmo formato da online. O servidor não participa do mapa, da busca nem da rota. O mesmo código gera três aplicativos: este, o [Vrumbi Clima](https://github.com/ramosbiro/vrumbi-clima) e o [Vrumbi Treino](https://github.com/ramosbiro/vrumbi-treino).
+
+Arquitetura, decisões, números e limites: **[TECNOLOGIA.md](TECNOLOGIA.md)**
+
+Mapas © colaboradores do [OpenStreetMap](https://www.openstreetmap.org/copyright).
 
 ---
 <div align="center">
