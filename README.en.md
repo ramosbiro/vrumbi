@@ -38,5 +38,8 @@ Architecture, decisions, numbers and limits: **[TECHNOLOGY.md](TECHNOLOGY.md)**
 
 Maps © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 
+## Support
+This project is made by one person, in free time, and it is free, with no ads and no accounts. If it was useful to you, your support, of any amount, helps the work to go on. **[Support](https://ramosbiro.github.io/apoio/?lang=en)** (Pix, for Brazilian banks). A star or a report also helps.
+
 ---
 © 2026 [Leandro Ramos](https://github.com/ramosbiro). All rights reserved. The app's source code is not hosted here.
