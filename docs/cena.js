@@ -167,15 +167,20 @@ function medir() {
 
 // idioma: português ou inglês, lembrado neste navegador
 let lg = new URLSearchParams(location.search).get('lang') || localStorage.getItem('idioma') || (navigator.language.startsWith('pt') ? 'pt' : 'en');
-const T = (pt, en) => (lg === 'pt' ? pt : en);
+let dizer = (t) => t, lingua = lg === 'pt' ? 'pt' : 'en'; // o texto no idioma escolhido, a partir do inglês
+const T = (pt, en) => (lg === 'pt' ? pt : dizer(en));
+const idioma = $('.idioma');
 function traduzir() {
     document.documentElement.lang = lg === 'pt' ? 'pt-BR' : 'en';
     $$('[data-en]').forEach((e) => { e.dataset.pt ??= e.innerHTML; e.innerHTML = lg === 'pt' ? e.dataset.pt : e.dataset.en; });
-    $('.idioma').innerHTML = lg === 'pt' ? '<span class="longo">English</span><span class="curto" aria-hidden="true">EN</span>' : '<span class="longo">Português</span><span class="curto" aria-hidden="true">PT</span>';
-    $('.idioma').setAttribute('aria-label', lg === 'pt' ? 'English' : 'Português');
+    document.title = T('Vrumbi: GPS que funciona sem internet', 'Vrumbi: GPS that works without internet');
+    idioma.innerHTML = lg === 'pt' ? '<span class="longo">English</span><span class="curto" aria-hidden="true">EN</span>' : '<span class="longo">Português</span><span class="curto" aria-hidden="true">PT</span>';
+    idioma.setAttribute('aria-label', lg === 'pt' ? 'English' : 'Português');
 }
-$('.idioma').addEventListener('click', () => { lg = lg === 'pt' ? 'en' : 'pt'; localStorage.setItem('idioma', lg); traduzir(); pedir(); });
+idioma.addEventListener('click', () => { lg = lg === 'pt' ? 'en' : 'pt'; localStorage.setItem('idioma', lg); traduzir(); pedir(); });
 traduzir();
 addEventListener('scroll', pedir, { passive: true });
 addEventListener('resize', medir);
 medir();
+// os outros idiomas, com as bandeiras, e o movimento; sem eles o botão acima continua valendo
+import('/idiomas/vida.js?v=2').then((m) => m.page(idioma, new URL('textos.js?v=1', document.baseURI).href, (k, diz) => { lingua = k; lg = k === 'pt' ? 'pt' : 'en'; dizer = diz; traduzir(); pedir(); }, { cards: '.parada .painel, .tira figure, .grade > div, .gift', leads: '.mais > h2, .chegada h2', texts: 'h2, h3, p:not(:has(a, button))' })).catch(() => {});
